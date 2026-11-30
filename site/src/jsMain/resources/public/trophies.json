@@ -2,11 +2,11 @@
   "stats": [
     {
       "key": "level",
-      "value": "468"
+      "value": "469"
     },
     {
       "key": "games",
-      "value": "354"
+      "value": "355"
     },
     {
       "key": "completion",
@@ -14,23 +14,23 @@
     },
     {
       "key": "platinums",
-      "value": "160"
+      "value": "161"
     },
     {
       "key": "total",
-      "value": "7548"
+      "value": "7557"
     },
     {
       "key": "gold",
-      "value": "773"
+      "value": "778"
     },
     {
       "key": "silver",
-      "value": "1703"
+      "value": "1705"
     },
     {
       "key": "bronze",
-      "value": "4912"
+      "value": "4913"
     }
   ],
   "games": [
@@ -38,21 +38,21 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
-      "percentText": "7% · platinum locked",
+      "percentText": "8% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR13463_00_006ABB71B1E32457171EDC8FABBA39213164972DE2/BF8D1D967A7560E420CB73F41D1F845E6399F287.PNG",
+      "alt": "Call of Duty® Modern Warfare® cover",
+      "name": "Call of Duty® Modern Warfare®",
+      "percentText": "0% · platinum locked",
       "muted": false
     },
     {
       "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/478F62E396AB3640F31911C68CA0D3F855B03E5F.PNG",
       "alt": "We Were Here Together cover",
       "name": "We Were Here Together",
-      "percentText": "50% · platinum locked",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/43D7A632045917EA1F35F8F9958A5B5BE019013A.PNG",
-      "alt": "Ride 2 cover",
-      "name": "Ride 2",
-      "percentText": "91% · platinum locked",
+      "percentText": "100% · platinum earned",
       "muted": false
     },
     {
@@ -60,6 +60,13 @@
       "alt": "Marvel's Wolverine cover",
       "name": "Marvel's Wolverine",
       "percentText": "18% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/43D7A632045917EA1F35F8F9958A5B5BE019013A.PNG",
+      "alt": "Ride 2 cover",
+      "name": "Ride 2",
+      "percentText": "91% · platinum locked",
       "muted": false
     },
     {
@@ -96,16 +103,81 @@
       "name": "We Were Here Too",
       "percentText": "100% · platinum earned",
       "muted": false
-    },
-    {
-      "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR30068_00_0091887B2FEF885559085A64D7378ABEFDE5E8C119/B03B81760460633DF1450920EB7CBF9716D52156.PNG",
-      "alt": "Moving Out 2 cover",
-      "name": "Moving Out 2",
-      "percentText": "100% · platinum earned",
-      "muted": false
     }
   ],
   "trophies": [
+    {
+      "tier": "BRONZE",
+      "name": "T**s Ass Drug Money",
+      "gameName": "Grand Theft Auto VI",
+      "rarityPercent": "43.4",
+      "earnedAt": "2026-11-30T00:47:10Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8a7c5bc6-16e0-46b9-97b8-873fb4663540.png"
+    },
+    {
+      "tier": "PLATINUM",
+      "name": "The Curse of Castle Rock",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "16.1",
+      "earnedAt": "2026-11-29T22:08:13Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/BA661BFF5DE1D18092D04C05FC6EC37C39EB156B.PNG"
+    },
+    {
+      "tier": "GOLD",
+      "name": "Together",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "25.2",
+      "earnedAt": "2026-11-29T22:08:13Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/239EFAC30BB190E50F15F367E62B28FF501A2813.PNG"
+    },
+    {
+      "tier": "GOLD",
+      "name": "Cardinal Correction",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "32.5",
+      "earnedAt": "2026-11-29T22:01:05Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/28D580717FC4C5CB209379FE9998F32EECBE4810.PNG"
+    },
+    {
+      "tier": "GOLD",
+      "name": "We Were Here",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "24.3",
+      "earnedAt": "2026-11-29T22:01:05Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/C116C295004D9E42132BF3F6888188128AE148EB.PNG"
+    },
+    {
+      "tier": "GOLD",
+      "name": "Mixed Feelings",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "33.7",
+      "earnedAt": "2026-11-29T21:56:01Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/4144D1D9B3373BF8FD4CB74D6171CE952B2FA2FE.PNG"
+    },
+    {
+      "tier": "GOLD",
+      "name": "Reflection",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "35.3",
+      "earnedAt": "2026-11-29T21:49:57Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/A77C3215D025054609874F31B147388017B2106A.PNG"
+    },
+    {
+      "tier": "SILVER",
+      "name": "Recipe for Disasters",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "36.4",
+      "earnedAt": "2026-11-29T21:37:15Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/577C855F84906487B333EDB1E0FF5D479DB47FD0.PNG"
+    },
+    {
+      "tier": "SILVER",
+      "name": "Water you waiting for",
+      "gameName": "We Were Here Together",
+      "rarityPercent": "37.0",
+      "earnedAt": "2026-11-29T21:23:17Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/7A428E78DB05B3F5F0FAB3BE2FC30462ED47BD81.PNG"
+    },
     {
       "tier": "SILVER",
       "name": "Shock Therapy",
@@ -113,78 +185,6 @@
       "rarityPercent": "44.9",
       "earnedAt": "2026-11-26T19:55:09Z",
       "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/C13E6382D8246CB6BE25A2B66BFB841625A66811.PNG"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "The Cathedral",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "46.8",
-      "earnedAt": "2026-11-26T19:51:38Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/3EB0B8DE5472CD098303D843DBE5DC5289ED7CEF.PNG"
-    },
-    {
-      "tier": "GOLD",
-      "name": "100 wheels",
-      "gameName": "Ride 2",
-      "rarityPercent": "5.6",
-      "earnedAt": "2026-11-25T22:15:49Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/508381B4B0E5889BE0549E69E20FED3B12DE1655.PNG"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Silver",
-      "gameName": "Ride 2",
-      "rarityPercent": "3.1",
-      "earnedAt": "2026-11-25T22:00:01Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/83F9158A8B9D97294B95CDD9F23FD3409135983D.PNG"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Trust",
-      "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "49.2",
-      "earnedAt": "2026-11-24T23:54:59Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png"
-    },
-    {
-      "tier": "GOLD",
-      "name": "Grand Orders",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "32.6",
-      "earnedAt": "2026-11-23T23:32:03Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/E047C05178F68520A1BC41F2794493E0E33FF493.PNG"
-    },
-    {
-      "tier": "GOLD",
-      "name": "Equivalent Exchange",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "33.9",
-      "earnedAt": "2026-11-23T23:22:19Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/659E9E99FF1F5A941928DD0006F866D590D664EB.PNG"
-    },
-    {
-      "tier": "GOLD",
-      "name": "Minor Illusion",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "35.4",
-      "earnedAt": "2026-11-23T23:09:16Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/9DE10CFB7483401000AE440083FDA91E6B736DF2.PNG"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Growing Pains",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "36.6",
-      "earnedAt": "2026-11-23T22:51:38Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/CD9AB31161F9126C4FC5427369AC44AC3844D9BA.PNG"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Buoyfriends",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "37.2",
-      "earnedAt": "2026-11-23T22:30:38Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/E7D9A5F729A1E25CD847F2406EF01445C04B7D99.PNG"
     }
   ]
 }

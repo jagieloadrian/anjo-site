@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7557"
+      "value": "7560"
     },
     {
       "key": "gold",
@@ -26,11 +26,11 @@
     },
     {
       "key": "silver",
-      "value": "1705"
+      "value": "1706"
     },
     {
       "key": "bronze",
-      "value": "4913"
+      "value": "4915"
     }
   ],
   "games": [
@@ -39,6 +39,13 @@
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
       "percentText": "8% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/128ceb3a-3c51-4547-84f7-8569651067db.png",
+      "alt": "Marvel's Wolverine cover",
+      "name": "Marvel's Wolverine",
+      "percentText": "24% · platinum locked",
       "muted": false
     },
     {
@@ -53,13 +60,6 @@
       "alt": "We Were Here Together cover",
       "name": "We Were Here Together",
       "percentText": "100% · platinum earned",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/128ceb3a-3c51-4547-84f7-8569651067db.png",
-      "alt": "Marvel's Wolverine cover",
-      "name": "Marvel's Wolverine",
-      "percentText": "18% · platinum locked",
       "muted": false
     },
     {
@@ -107,10 +107,34 @@
   ],
   "trophies": [
     {
+      "tier": "SILVER",
+      "name": "Kicked the Bucket",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "74.3",
+      "earnedAt": "2026-11-30T19:08:54Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/c6712591-4671-46a9-87c2-6a8ad1313227.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Cache Crusher",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "60.7",
+      "earnedAt": "2026-11-30T18:50:58Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/295d36f0-be37-44eb-b763-63a8628e915d.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Spiral Cut",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "67.6",
+      "earnedAt": "2026-11-30T18:37:17Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/c6cc4f4d-f3df-4827-8bb5-cfa80387e487.png"
+    },
+    {
       "tier": "BRONZE",
       "name": "T**s Ass Drug Money",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "43.4",
+      "rarityPercent": "45.3",
       "earnedAt": "2026-11-30T00:47:10Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8a7c5bc6-16e0-46b9-97b8-873fb4663540.png"
     },
@@ -161,30 +185,6 @@
       "rarityPercent": "35.3",
       "earnedAt": "2026-11-29T21:49:57Z",
       "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/A77C3215D025054609874F31B147388017B2106A.PNG"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Recipe for Disasters",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "36.4",
-      "earnedAt": "2026-11-29T21:37:15Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/577C855F84906487B333EDB1E0FF5D479DB47FD0.PNG"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Water you waiting for",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "37.0",
-      "earnedAt": "2026-11-29T21:23:17Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/7A428E78DB05B3F5F0FAB3BE2FC30462ED47BD81.PNG"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Shock Therapy",
-      "gameName": "We Were Here Together",
-      "rarityPercent": "44.9",
-      "earnedAt": "2026-11-26T19:55:09Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21354_00_00928B3B51E70730B11169A8F085EC8F2F8838D852/C13E6382D8246CB6BE25A2B66BFB841625A66811.PNG"
     }
   ]
 }

@@ -14,15 +14,15 @@
     },
     {
       "key": "platinums",
-      "value": "161"
+      "value": "162"
     },
     {
       "key": "total",
-      "value": "7567"
+      "value": "7570"
     },
     {
       "key": "gold",
-      "value": "778"
+      "value": "779"
     },
     {
       "key": "silver",
@@ -30,7 +30,7 @@
     },
     {
       "key": "bronze",
-      "value": "4922"
+      "value": "4923"
     }
   ],
   "games": [
@@ -45,7 +45,7 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
       "alt": "Warhammer 40,000: Space Marine 2 cover",
       "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "2% · platinum locked",
+      "percentText": "4% · platinum locked",
       "muted": false
     },
     {
@@ -53,6 +53,13 @@
       "alt": "Marvel's Wolverine cover",
       "name": "Marvel's Wolverine",
       "percentText": "30% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/43D7A632045917EA1F35F8F9958A5B5BE019013A.PNG",
+      "alt": "Ride 2 cover",
+      "name": "Ride 2",
+      "percentText": "100% · platinum earned",
       "muted": false
     },
     {
@@ -67,13 +74,6 @@
       "alt": "We Were Here Together cover",
       "name": "We Were Here Together",
       "percentText": "100% · platinum earned",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/43D7A632045917EA1F35F8F9958A5B5BE019013A.PNG",
-      "alt": "Ride 2 cover",
-      "name": "Ride 2",
-      "percentText": "91% · platinum locked",
       "muted": false
     },
     {
@@ -108,6 +108,30 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "Chaos All Along",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "51.7",
+      "earnedAt": "2026-12-03T23:25:18Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/301a3ba4-062f-4ea5-b5fd-4c79490a4a8c.png"
+    },
+    {
+      "tier": "PLATINUM",
+      "name": "Ride 2 Maestro",
+      "gameName": "Ride 2",
+      "rarityPercent": "0.8",
+      "earnedAt": "2026-12-03T19:26:50Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/7C72FDD47F1A5069DCC649969D7B1CA91D21B07E.PNG"
+    },
+    {
+      "tier": "GOLD",
+      "name": "The best",
+      "gameName": "Ride 2",
+      "rarityPercent": "1.0",
+      "earnedAt": "2026-12-03T19:26:50Z",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/B42AA657D8CA68093F91B3993D0DEE06CDB34AB3.PNG"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Unleash the Cannon",
       "gameName": "Warhammer 40,000: Space Marine 2",
       "rarityPercent": "65.5",
@@ -126,7 +150,7 @@
       "tier": "BRONZE",
       "name": "Hot Together",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "19.2",
+      "rarityPercent": "20.3",
       "earnedAt": "2026-12-02T22:29:09Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac8702aa-3652-4e2d-aec8-91a6457ca897.png"
     },
@@ -142,7 +166,7 @@
       "tier": "BRONZE",
       "name": "Crash Course",
       "gameName": "Marvel's Wolverine",
-      "rarityPercent": "71.9",
+      "rarityPercent": "71.8",
       "earnedAt": "2026-12-01T22:01:02Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/9dde1041-b10b-4b3e-a1e9-af6b5112d68f.png"
     },
@@ -161,30 +185,6 @@
       "rarityPercent": "72.4",
       "earnedAt": "2026-12-01T21:48:45Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/23d1e53a-7b60-47e4-93fc-f34d6d9a3862.png"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Kicked the Bucket",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "74.3",
-      "earnedAt": "2026-11-30T19:08:54Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/c6712591-4671-46a9-87c2-6a8ad1313227.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Cache Crusher",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "60.7",
-      "earnedAt": "2026-11-30T18:50:58Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/295d36f0-be37-44eb-b763-63a8628e915d.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Spiral Cut",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "67.6",
-      "earnedAt": "2026-11-30T18:37:17Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/c6cc4f4d-f3df-4827-8bb5-cfa80387e487.png"
     }
   ]
 }

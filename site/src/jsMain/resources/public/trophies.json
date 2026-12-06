@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7573"
+      "value": "7574"
     },
     {
       "key": "gold",
@@ -30,7 +30,7 @@
     },
     {
       "key": "bronze",
-      "value": "4926"
+      "value": "4927"
     }
   ],
   "games": [
@@ -38,14 +38,7 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
-      "percentText": "10% · platinum locked",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
-      "alt": "Warhammer 40,000: Space Marine 2 cover",
-      "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "7% · platinum locked",
+      "percentText": "11% · platinum locked",
       "muted": false
     },
     {
@@ -53,6 +46,13 @@
       "alt": "Marvel's Wolverine cover",
       "name": "Marvel's Wolverine",
       "percentText": "31% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
+      "alt": "Warhammer 40,000: Space Marine 2 cover",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "percentText": "7% · platinum locked",
       "muted": false
     },
     {
@@ -106,6 +106,14 @@
     }
   ],
   "trophies": [
+    {
+      "tier": "BRONZE",
+      "name": "Sneakthief",
+      "gameName": "Grand Theft Auto VI",
+      "rarityPercent": "6.2",
+      "earnedAt": "2026-12-06T02:23:28Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ca80c0ae-6634-4584-892c-c87b6a7a1164.png"
+    },
     {
       "tier": "BRONZE",
       "name": "Target Acquired",
@@ -174,17 +182,9 @@
       "tier": "BRONZE",
       "name": "Hot Together",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "21.4",
+      "rarityPercent": "22.5",
       "earnedAt": "2026-12-02T22:29:09Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac8702aa-3652-4e2d-aec8-91a6457ca897.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Poseidon's Kiss",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "49.4",
-      "earnedAt": "2026-12-02T21:16:50Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/10739dc2-2228-4725-bf78-6150bc199a4d.png"
     }
   ]
 }

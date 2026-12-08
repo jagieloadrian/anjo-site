@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7577"
+      "value": "7579"
     },
     {
       "key": "gold",
@@ -30,7 +30,7 @@
     },
     {
       "key": "bronze",
-      "value": "4930"
+      "value": "4932"
     }
   ],
   "games": [
@@ -45,14 +45,14 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
       "alt": "Warhammer 40,000: Space Marine 2 cover",
       "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "11% · platinum locked",
+      "percentText": "13% · platinum locked",
       "muted": false
     },
     {
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/128ceb3a-3c51-4547-84f7-8569651067db.png",
       "alt": "Marvel's Wolverine cover",
       "name": "Marvel's Wolverine",
-      "percentText": "31% · platinum locked",
+      "percentText": "32% · platinum locked",
       "muted": false
     },
     {
@@ -108,6 +108,22 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "Enemy Revealed",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "39.1",
+      "earnedAt": "2026-12-07T22:49:01Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/c5aa4ee8-0b8f-4fa8-8d19-53759f459fe5.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Careful What You Wish For",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "66.8",
+      "earnedAt": "2026-12-07T20:51:24Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/aca457dc-aed9-49b7-8618-1aa103a26830.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Crude but Effective",
       "gameName": "Warhammer 40,000: Space Marine 2",
       "rarityPercent": "32.4",
@@ -134,7 +150,7 @@
       "tier": "BRONZE",
       "name": "Sneakthief",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "6.6",
+      "rarityPercent": "6.9",
       "earnedAt": "2026-12-06T02:23:28Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ca80c0ae-6634-4584-892c-c87b6a7a1164.png"
     },
@@ -169,22 +185,6 @@
       "rarityPercent": "51.7",
       "earnedAt": "2026-12-03T23:25:18Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/301a3ba4-062f-4ea5-b5fd-4c79490a4a8c.png"
-    },
-    {
-      "tier": "PLATINUM",
-      "name": "Ride 2 Maestro",
-      "gameName": "Ride 2",
-      "rarityPercent": "0.8",
-      "earnedAt": "2026-12-03T19:26:50Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/7C72FDD47F1A5069DCC649969D7B1CA91D21B07E.PNG"
-    },
-    {
-      "tier": "GOLD",
-      "name": "The best",
-      "gameName": "Ride 2",
-      "rarityPercent": "1.0",
-      "earnedAt": "2026-12-03T19:26:50Z",
-      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11295_00_0080E9AE135E5B9EC72AF7E461FCA0AF1798D7E71E/B42AA657D8CA68093F91B3993D0DEE06CDB34AB3.PNG"
     }
   ]
 }

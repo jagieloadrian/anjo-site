@@ -2,7 +2,7 @@
   "stats": [
     {
       "key": "level",
-      "value": "469"
+      "value": "470"
     },
     {
       "key": "games",
@@ -10,7 +10,7 @@
     },
     {
       "key": "completion",
-      "value": "48%"
+      "value": "49%"
     },
     {
       "key": "platinums",
@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7591"
+      "value": "7597"
     },
     {
       "key": "gold",
@@ -26,11 +26,11 @@
     },
     {
       "key": "silver",
-      "value": "1708"
+      "value": "1711"
     },
     {
       "key": "bronze",
-      "value": "4939"
+      "value": "4942"
     }
   ],
   "games": [
@@ -38,14 +38,14 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/128ceb3a-3c51-4547-84f7-8569651067db.png",
       "alt": "Marvel's Wolverine cover",
       "name": "Marvel's Wolverine",
-      "percentText": "58% · platinum locked",
+      "percentText": "67% · platinum locked",
       "muted": false
     },
     {
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
       "alt": "Warhammer 40,000: Space Marine 2 cover",
       "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "28% · platinum locked",
+      "percentText": "33% · platinum locked",
       "muted": false
     },
     {
@@ -107,6 +107,54 @@
   ],
   "trophies": [
     {
+      "tier": "SILVER",
+      "name": "Full Barrel",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "17.6",
+      "earnedAt": "2026-12-11T00:24:49Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/96545534-8d5d-4cb8-be81-7b96cc42e96c.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "A Previous Life",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "58.1",
+      "earnedAt": "2026-12-11T00:16:56Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/5a1f5d8b-c823-460f-a2ec-18e2ec7b93e1.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Field of Battle",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "43.9",
+      "earnedAt": "2026-12-10T23:14:11Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/4171399c-b64e-466e-ba67-79522bfa204b.png"
+    },
+    {
+      "tier": "SILVER",
+      "name": "The Art of Dismemberment",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "27.0",
+      "earnedAt": "2026-12-10T22:42:01Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/bdafccf3-7486-4cec-8b43-3853cd013bcc.png"
+    },
+    {
+      "tier": "SILVER",
+      "name": "Had To Put Him Down",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "58.7",
+      "earnedAt": "2026-12-10T22:14:36Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/70b83ede-6701-4952-914b-c62fafddc6fd.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Harmer's Market",
+      "gameName": "Marvel's Wolverine",
+      "rarityPercent": "30.6",
+      "earnedAt": "2026-12-10T21:58:45Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/0cc5ffd9-4186-4eb5-80b5-7817f7a67955.png"
+    },
+    {
       "tier": "BRONZE",
       "name": "Undercover",
       "gameName": "Marvel's Wolverine",
@@ -137,54 +185,6 @@
       "rarityPercent": "62.9",
       "earnedAt": "2026-12-09T23:43:57Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/ce981e3c-736b-4e24-8103-87ed8798b625.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Cut Just As Deep",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "26.9",
-      "earnedAt": "2026-12-09T23:18:41Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/8efcda0e-022b-48c3-9bd5-497daab9d7a3.png"
-    },
-    {
-      "tier": "GOLD",
-      "name": "I'll Be Watching You",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "34.4",
-      "earnedAt": "2026-12-08T22:25:10Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/92110e94-7ed8-4549-a397-c7da9eef2d7e.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Into the Abyss",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "35.1",
-      "earnedAt": "2026-12-08T22:12:25Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/25aa3042-b607-40a2-8767-bbfbdb06e3f8.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Break of Dawn",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "35.2",
-      "earnedAt": "2026-12-08T21:22:06Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/e1b27d8e-2fed-4a02-b326-25c8cbbff4a2.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "My Face Is My Shield",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "4.5",
-      "earnedAt": "2026-12-08T20:36:18Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/d831aeca-fb50-4634-93fe-4668376ea1f6.png"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Why Is It Always You Three?",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "38.0",
-      "earnedAt": "2026-12-08T20:30:33Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/1ff170cc-9264-466f-b90d-b90b9e0ca6fc.png"
     }
   ]
 }

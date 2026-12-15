@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7608"
+      "value": "7610"
     },
     {
       "key": "gold",
@@ -30,10 +30,17 @@
     },
     {
       "key": "bronze",
-      "value": "4946"
+      "value": "4948"
     }
   ],
   "games": [
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
+      "alt": "Warhammer 40,000: Space Marine 2 cover",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "percentText": "36% · platinum locked",
+      "muted": false
+    },
     {
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
@@ -46,13 +53,6 @@
       "alt": "Marvel's Wolverine cover",
       "name": "Marvel's Wolverine",
       "percentText": "100% · platinum earned",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
-      "alt": "Warhammer 40,000: Space Marine 2 cover",
-      "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "33% · platinum locked",
       "muted": false
     },
     {
@@ -108,9 +108,25 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "Sic Semper Tyrannis",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "24.6",
+      "earnedAt": "2026-12-15T22:30:58Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/8b858566-04f8-4520-83da-5164984d0212.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Guardian's Might",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "4.2",
+      "earnedAt": "2026-12-15T22:14:49Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/3fa164a3-557d-4f13-9c17-a18de072e27e.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Treat Yo Self",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "35.3",
+      "rarityPercent": "36.0",
       "earnedAt": "2026-12-12T00:02:33Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/9b956bc1-a781-4940-8c1c-5abe1d6a412c.png"
     },
@@ -169,22 +185,6 @@
       "rarityPercent": "54.9",
       "earnedAt": "2026-12-11T21:18:20Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/ffb2f271-73e0-4b3c-b615-a82581c6a941.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Small Mercies",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "56.1",
-      "earnedAt": "2026-12-11T20:43:25Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/e83e3091-a837-4129-a39c-99396bf57f29.png"
-    },
-    {
-      "tier": "SILVER",
-      "name": "Crate Collector",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "15.7",
-      "earnedAt": "2026-12-11T20:38:55Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/1f5526b0-e771-420b-9cec-f4b4bd9f728e.png"
     }
   ]
 }

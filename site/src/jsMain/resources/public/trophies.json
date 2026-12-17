@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7616"
+      "value": "7620"
     },
     {
       "key": "gold",
@@ -26,26 +26,26 @@
     },
     {
       "key": "silver",
-      "value": "1715"
+      "value": "1716"
     },
     {
       "key": "bronze",
-      "value": "4954"
+      "value": "4957"
     }
   ],
   "games": [
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
-      "alt": "Warhammer 40,000: Space Marine 2 cover",
-      "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "44% · platinum locked",
-      "muted": false
-    },
     {
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
       "percentText": "12% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
+      "alt": "Warhammer 40,000: Space Marine 2 cover",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "percentText": "52% · platinum locked",
       "muted": false
     },
     {
@@ -108,6 +108,38 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "Immovable Object",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "8.2",
+      "earnedAt": "2026-12-16T21:40:54Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/df59b5e8-cbb3-4435-a8de-2f57d7e4ff36.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Outbound Payload",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "18.8",
+      "earnedAt": "2026-12-16T21:24:13Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/3ec889a0-7622-42ba-bcf0-7e3b12762e52.png"
+    },
+    {
+      "tier": "SILVER",
+      "name": "Data Mining",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "1.5",
+      "earnedAt": "2026-12-16T21:12:16Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/1474619f-0b34-47a3-9e69-e44f9b8a89ab.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Xenos Exterminator",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "21.2",
+      "earnedAt": "2026-12-16T21:05:11Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f1f0f2cc-23e8-4ce3-bbeb-efd07d2e7b26.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Resurrection",
       "gameName": "Warhammer 40,000: Space Marine 2",
       "rarityPercent": "18.2",
@@ -153,38 +185,6 @@
       "rarityPercent": "21.9",
       "earnedAt": "2026-12-15T23:11:10Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/79ec9684-dc20-4ccf-acc5-cb968b5f7709.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Sic Semper Tyrannis",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "24.6",
-      "earnedAt": "2026-12-15T22:30:58Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/8b858566-04f8-4520-83da-5164984d0212.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Guardian's Might",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "4.2",
-      "earnedAt": "2026-12-15T22:14:49Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/3fa164a3-557d-4f13-9c17-a18de072e27e.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Treat Yo Self",
-      "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "36.3",
-      "earnedAt": "2026-12-12T00:02:33Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/9b956bc1-a781-4940-8c1c-5abe1d6a412c.png"
-    },
-    {
-      "tier": "PLATINUM",
-      "name": "I'm The Best There Is...",
-      "gameName": "Marvel's Wolverine",
-      "rarityPercent": "13.3",
-      "earnedAt": "2026-12-11T22:58:06Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57054_00/03da397f-2aee-4207-afc3-64ff344f9c59.png"
     }
   ]
 }

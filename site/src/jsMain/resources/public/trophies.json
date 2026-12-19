@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7621"
+      "value": "7622"
     },
     {
       "key": "gold",
@@ -30,7 +30,7 @@
     },
     {
       "key": "bronze",
-      "value": "4958"
+      "value": "4959"
     }
   ],
   "games": [
@@ -38,7 +38,7 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
-      "percentText": "14% · platinum locked",
+      "percentText": "15% · platinum locked",
       "muted": false
     },
     {
@@ -108,9 +108,17 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "Earn Cash, Not Kudos",
+      "gameName": "Grand Theft Auto VI",
+      "rarityPercent": "1.3",
+      "earnedAt": "2026-12-19T00:03:36Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61e3e28a-a4a4-4f0a-8b1e-3aaea39cb1e5.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Personal Best",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "15.4",
+      "rarityPercent": "15.7",
       "earnedAt": "2026-12-17T23:08:53Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/81096cf8-b633-486c-a4f4-48f3dee7ee2e.png"
     },
@@ -177,14 +185,6 @@
       "rarityPercent": "1.6",
       "earnedAt": "2026-12-15T23:54:27Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/c047ebed-67ee-4e46-86be-66f539bcc91d.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Dead Center",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "6.1",
-      "earnedAt": "2026-12-15T23:51:23Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/ec2fc15d-1c21-403a-bcca-8ebaebab6f42.png"
     }
   ]
 }

@@ -6,7 +6,7 @@
     },
     {
       "key": "games",
-      "value": "356"
+      "value": "357"
     },
     {
       "key": "completion",
@@ -39,6 +39,13 @@
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
       "percentText": "15% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47233_00/ba2ab3d3-c9ef-47d4-8002-480e57147c5f.png",
+      "alt": "Gothic Classic cover",
+      "name": "Gothic Classic",
+      "percentText": "0% · platinum locked",
       "muted": false
     },
     {
@@ -96,13 +103,6 @@
       "name": "Call of Duty® Modern Warfare® III",
       "percentText": "100% · platinum earned",
       "muted": false
-    },
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53038_00/56cc0cdc-1076-4a90-8a12-27be9e466174.png",
-      "alt": "We Were Here Too cover",
-      "name": "We Were Here Too",
-      "percentText": "100% · platinum earned",
-      "muted": false
     }
   ],
   "trophies": [
@@ -110,7 +110,7 @@
       "tier": "BRONZE",
       "name": "Earn Cash, Not Kudos",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "1.4",
+      "rarityPercent": "1.5",
       "earnedAt": "2026-12-19T00:03:36Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61e3e28a-a4a4-4f0a-8b1e-3aaea39cb1e5.png"
     },
@@ -118,7 +118,7 @@
       "tier": "BRONZE",
       "name": "Personal Best",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "16.4",
+      "rarityPercent": "16.6",
       "earnedAt": "2026-12-17T23:08:53Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/81096cf8-b633-486c-a4f4-48f3dee7ee2e.png"
     },

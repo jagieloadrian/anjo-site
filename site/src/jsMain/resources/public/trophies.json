@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7623"
+      "value": "7626"
     },
     {
       "key": "gold",
@@ -30,7 +30,7 @@
     },
     {
       "key": "bronze",
-      "value": "4960"
+      "value": "4963"
     }
   ],
   "games": [
@@ -38,7 +38,14 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
-      "percentText": "17% · platinum locked",
+      "percentText": "20% · platinum locked",
+      "muted": false
+    },
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
+      "alt": "Warhammer 40,000: Space Marine 2 cover",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "percentText": "53% · platinum locked",
       "muted": false
     },
     {
@@ -46,13 +53,6 @@
       "alt": "Gothic Classic cover",
       "name": "Gothic Classic",
       "percentText": "0% · platinum locked",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
-      "alt": "Warhammer 40,000: Space Marine 2 cover",
-      "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "52% · platinum locked",
       "muted": false
     },
     {
@@ -108,9 +108,33 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "This Was No Boat Accident",
+      "gameName": "Grand Theft Auto VI",
+      "rarityPercent": "13.2",
+      "earnedAt": "2026-12-27T23:40:52Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c7e9d4cc-6ff9-4aee-a430-a2e70f170c30.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Master of Arsenal",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "2.0",
+      "earnedAt": "2026-12-27T22:29:01Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/061157a1-0b25-4798-8c65-776a72779749.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Fair Game",
+      "gameName": "Grand Theft Auto VI",
+      "rarityPercent": "2.3",
+      "earnedAt": "2026-12-27T21:01:23Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/4e1a44fb-0e3b-4446-8690-a19b19df3488.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Spin On This!",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "13.3",
+      "rarityPercent": "13.7",
       "earnedAt": "2026-12-27T02:09:04Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/46a62795-acb3-4b2d-b69a-5daae13359ca.png"
     },
@@ -126,7 +150,7 @@
       "tier": "BRONZE",
       "name": "Personal Best",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "17.3",
+      "rarityPercent": "17.5",
       "earnedAt": "2026-12-17T23:08:53Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/81096cf8-b633-486c-a4f4-48f3dee7ee2e.png"
     },
@@ -161,30 +185,6 @@
       "rarityPercent": "21.1",
       "earnedAt": "2026-12-16T21:05:11Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f1f0f2cc-23e8-4ce3-bbeb-efd07d2e7b26.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Resurrection",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "18.2",
-      "earnedAt": "2026-12-16T00:48:00Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/eb89046d-c8d7-4a05-b1eb-c3298c6c0d9c.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Silence",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "22.0",
-      "earnedAt": "2026-12-16T00:36:42Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/00e02075-fd1a-44fa-8bc0-8ab5ec21f4b6.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Douse the Flames",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "19.1",
-      "earnedAt": "2026-12-16T00:02:12Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/2a306aa4-d65a-4daa-902f-2e7f7da1e963.png"
     }
   ]
 }

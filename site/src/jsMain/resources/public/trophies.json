@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7631"
+      "value": "7633"
     },
     {
       "key": "gold",
@@ -26,11 +26,11 @@
     },
     {
       "key": "silver",
-      "value": "1716"
+      "value": "1717"
     },
     {
       "key": "bronze",
-      "value": "4968"
+      "value": "4969"
     }
   ],
   "games": [
@@ -45,7 +45,7 @@
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
       "alt": "Warhammer 40,000: Space Marine 2 cover",
       "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "59% · platinum locked",
+      "percentText": "63% · platinum locked",
       "muted": false
     },
     {
@@ -108,9 +108,25 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "War Machine",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "5.6",
+      "earnedAt": "2026-12-29T23:18:21Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/1f9807ed-f567-4d38-a85c-d1a2ba074f43.png"
+    },
+    {
+      "tier": "SILVER",
+      "name": "Tactical Genius",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "2.3",
+      "earnedAt": "2026-12-29T22:27:30Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/91ebe684-e01a-441a-97b8-039f424a4362.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Little Boxes",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "13.9",
+      "rarityPercent": "14.2",
       "earnedAt": "2026-12-29T09:25:21Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8d6a0f84-05ff-4a75-9cfb-7a21b4d087f5.png"
     },
@@ -150,7 +166,7 @@
       "tier": "BRONZE",
       "name": "This Was No Boat Accident",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "13.4",
+      "rarityPercent": "13.6",
       "earnedAt": "2026-12-27T23:40:52Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c7e9d4cc-6ff9-4aee-a430-a2e70f170c30.png"
     },
@@ -166,25 +182,9 @@
       "tier": "BRONZE",
       "name": "Fair Game",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "2.4",
+      "rarityPercent": "2.5",
       "earnedAt": "2026-12-27T21:01:23Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/4e1a44fb-0e3b-4446-8690-a19b19df3488.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Spin On This!",
-      "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "14.0",
-      "earnedAt": "2026-12-27T02:09:04Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/46a62795-acb3-4b2d-b69a-5daae13359ca.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Earn Cash, Not Kudos",
-      "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "1.8",
-      "earnedAt": "2026-12-19T00:03:36Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61e3e28a-a4a4-4f0a-8b1e-3aaea39cb1e5.png"
     }
   ]
 }

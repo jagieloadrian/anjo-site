@@ -18,7 +18,7 @@
     },
     {
       "key": "total",
-      "value": "7635"
+      "value": "7640"
     },
     {
       "key": "gold",
@@ -30,22 +30,22 @@
     },
     {
       "key": "bronze",
-      "value": "4970"
+      "value": "4975"
     }
   ],
   "games": [
+    {
+      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
+      "alt": "Warhammer 40,000: Space Marine 2 cover",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "percentText": "75% · platinum locked",
+      "muted": false
+    },
     {
       "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
       "alt": "Grand Theft Auto VI cover",
       "name": "Grand Theft Auto VI",
       "percentText": "21% · platinum locked",
-      "muted": false
-    },
-    {
-      "imageUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/f932b446-ed2f-4702-a22a-441ef156f983.png",
-      "alt": "Warhammer 40,000: Space Marine 2 cover",
-      "name": "Warhammer 40,000: Space Marine 2",
-      "percentText": "68% · platinum locked",
       "muted": false
     },
     {
@@ -108,6 +108,46 @@
   "trophies": [
     {
       "tier": "BRONZE",
+      "name": "Thunderous Impact",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "7.1",
+      "earnedAt": "2027-01-02T02:32:44Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/0717ebd5-ffd4-45ff-95f1-6ef055cb5b8e.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Unwavering Faith",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "3.7",
+      "earnedAt": "2027-01-02T01:19:29Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/475cebda-b5e8-4c49-8fba-9d8ee6a4d641.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "Know No Fear",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "8.4",
+      "earnedAt": "2027-01-01T23:19:45Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/a816cb0f-445f-4766-9f8b-0b62b9661154.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "An End to Heresy",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "15.0",
+      "earnedAt": "2027-01-01T22:29:22Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/d3a62209-e520-402c-b802-9b66d1954046.png"
+    },
+    {
+      "tier": "BRONZE",
+      "name": "One Ugly Xenos",
+      "gameName": "Warhammer 40,000: Space Marine 2",
+      "rarityPercent": "9.1",
+      "earnedAt": "2027-01-01T22:10:53Z",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/2fa1e0a3-91c9-46d3-9b5c-cb88346c2efd.png"
+    },
+    {
+      "tier": "BRONZE",
       "name": "Dominator",
       "gameName": "Warhammer 40,000: Space Marine 2",
       "rarityPercent": "3.3",
@@ -142,49 +182,9 @@
       "tier": "BRONZE",
       "name": "Little Boxes",
       "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "14.5",
+      "rarityPercent": "14.7",
       "earnedAt": "2026-12-29T09:25:21Z",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8d6a0f84-05ff-4a75-9cfb-7a21b4d087f5.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Glorious Victory",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "14.2",
-      "earnedAt": "2026-12-28T23:03:28Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/838a73d9-630c-4604-8661-5a86e192ff3b.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Principia Imperialis",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "13.0",
-      "earnedAt": "2026-12-28T22:36:58Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/c3162f31-1d7a-45a3-83c5-4989e7676a5b.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "Lightning Strike",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "5.3",
-      "earnedAt": "2026-12-28T22:27:51Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/93c1cf35-dd56-46d0-90bf-164798145c8b.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "The Thousand Dead Sons",
-      "gameName": "Warhammer 40,000: Space Marine 2",
-      "rarityPercent": "13.2",
-      "earnedAt": "2026-12-28T21:34:51Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25220_00/03b577e2-e7e3-4c20-9cd6-de7323087fcb.png"
-    },
-    {
-      "tier": "BRONZE",
-      "name": "This Was No Boat Accident",
-      "gameName": "Grand Theft Auto VI",
-      "rarityPercent": "13.9",
-      "earnedAt": "2026-12-27T23:40:52Z",
-      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c7e9d4cc-6ff9-4aee-a430-a2e70f170c30.png"
     }
   ]
 }
